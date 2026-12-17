@@ -15,3 +15,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 ~$*
+
+# Personal study material stays on this computer.
+/04_excel/DAY_01_BUSINESS_UNDERSTANDING.md
+/04_excel/EXCEL_14_DAY_SELF_STUDY_GUIDE.md
+/01_documentation/step_2_audit_and_cleaning.md
+/personal_notes/

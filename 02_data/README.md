@@ -26,8 +26,8 @@ Place the following files beneath this directory before running the Python audit
 
 Keep original source headers and preserve IDs and ZIP prefixes as text when
 importing into Excel. The Python audit expects all eleven files and validates
-their headers. The main Excel guide starts with eight e-commerce files and treats
-geolocation and marketing as optional extensions.
+their headers. Keep marketing acquisition analysis separate from core order facts
+to preserve the correct table grain and metric definitions.
 
 From the project root, run:
 
@@ -40,4 +40,4 @@ The script creates cleaned and analytical CSVs under `02_data/processed` and
 refreshes the reports under `12_reports/data_quality_report`. Source files remain
 unchanged. Integer-cent columns support exact monetary reconciliation.
 
-See the root README for the Excel guide, test command, and report links.
+See the root README for the project overview, test command, and report links.
