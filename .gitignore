@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# Keep datasets local; preserve setup instructions in 02_data/README.md.
+02_data/**/*.csv
+02_data/**/*.zip
+02_data/**/*.parquet
+# Local editor, operating-system, and Excel temporary files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
